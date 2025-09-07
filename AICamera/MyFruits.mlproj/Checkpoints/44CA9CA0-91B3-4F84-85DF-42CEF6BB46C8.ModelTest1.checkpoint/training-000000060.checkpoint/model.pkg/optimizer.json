@@ -1,0 +1,1 @@
+[{"stepSize":0.99288821220397949,"point":{"strides":[1],"scalar":"double","shape":[260223],"index":0},"stopped":false,"hessian":{"shape":[0,0],"scalars":[]},"gradient":{"strides":[1],"scalar":"double","shape":[260223],"index":1},"value":0.019310784507513831,"residual":39.00353674933443}]
